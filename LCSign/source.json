@@ -525,6 +525,14 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "0.9.1",
+          "date": "2026-11-30",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9-4",
           "date": "2026-10-16",
           "localizedDescription": "A small build update for 0.9 with a number of bug fixes.\r\n\r\n- Fixed some pages not loading in webtoon reader\r\n- Improved webtoon reader memory usage (hopefully fixes crash after reading multiple chapters)\r\n- Fixed crash when searching anywhere in the macOS app\r\n- Various other bug fixes",
@@ -754,14 +762,6 @@
           "localizedDescription": "- Downloading support\r\n- External source language filtering\r\n- Multi-chapter selecting (for marking and downloading)\r\n- Manga page source labels\r\n- Crash fixes and performance improvements",
           "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.4/Aidoku.ipa",
           "size": 1715569,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.3.2",
-          "date": "2022-05-02",
-          "localizedDescription": "- Library sort options\r\n- Option to pin unread or updated manga in the library\r\n- Arabic, Portuguese, and Spanish localizations\r\n- CloudFlare bypass support\r\n- Crash fixes and other improvements",
-          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.3.2/Aidoku.ipa",
-          "size": 1607938,
           "minOSVersion": "15.0"
         }
       ],
@@ -1963,6 +1963,14 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "2.3.0-1",
+          "date": "2026-12-01",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixes:\r\n- Fixed false download-complete notifications when reopening the app.\r\n- Fixed crashes when browsing torrent files or managing trackers.\r\n- Improved stability when switching background download modes.\r\n\r\nFull Changelog [v2.2.0-1…v2.3.0-1](https://github.com/XITRIX/iTorrent/compare/v2.2.0-1...v2.3.0-1)",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.0-1",
           "date": "2026-07-19",
           "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.\r\n\r\n## Improvements:\r\n* Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\r\n* Made torrent details smoother and easier to use, with clearer download-priority controls and private-torrent information.\r\n* Improved media previewing so iTorrent can offer the best available player for each file.\r\n* Updated the torrent and media engines for better compatibility, stability, and recovery from unexpected errors.\r\n* Expanded and refined translations across all supported languages.\r\n\r\n## Fixes:\r\n* Fixed cases where magnet links could be saved inc",
@@ -2176,14 +2184,6 @@
           "localizedDescription": "- Implemented theme system to easy theme creating\r\n- Added dark theme\r\n- Added some alert views with errors instead of app crashing\r\n- Fixed a lot of bugs and fatal exceptions",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.4/iTorrent.ipa",
           "size": 34292734,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3",
-          "date": "2018-06-19",
-          "localizedDescription": "### Added:\r\n- Folders sorting in files view controllers\r\n- Ability to change sections order on main screen\r\n- Lots less visible features \r\n\r\n### Fixed:\r\n- Memory drain of TorrentFilesController\r\n- A lot of minor bugs",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.3/iTorrent.ipa",
-          "size": 34211608,
           "minOSVersion": "15.0"
         },
         {
