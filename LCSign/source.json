@@ -1313,6 +1313,14 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "4.9.0",
+          "date": "2026-12-16",
+          "localizedDescription": "# What's New in Mori 4.9.0\n\n### New Features & Enhancements\n\n* **File Sizes Before Download (#52)**: Quality buttons in the app and Quick Save show the file size when the server reports it.\n* **Facebook 1080p (#52)**: Available when the post offers it. SnapSave renders the file first, so it takes a little longer than 720p.\n* **TikTok Live Photos**: Photo posts save live photos as MP4, still slides as photos, and the sound as MP3.\n* **Reddit Galleries**: Photo galleries now download at original size.\n* **Private DNS Shortcut**: Settings → Network opens Android's network settings, where you can set Private DNS for the whole phone.\n* **Privacy Page**: [PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) lists the third-party services Mori contacts.\n\n### UI & Design\n\n* **Classic Navigation Bar**: Brings back the bottom navbar and the 4.7.0 Home controls, with Paste inside the input and a full-width Analyze button. Turn it on in Settings → Look & feel.\n* **Liquid (Beta)**: A new glass style in Settings → Look & feel → Glassmorphism. With the Classic Navigation Bar on, hold the navbar to lift a water drop that follows your finger. On Android the glass edges bend what is behi",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.8.0",
           "date": "2026-12-04",
           "localizedDescription": "# What's New in Mori 4.8.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Redesigned Home Screen**: Left-aligned header with quick Settings (top left) and History (top right) buttons, loading spinner next to the Mori title, outlined \"Media link\" input, and a bottom-left menu with a dropup for Gallery, Tools, and the Downloads bubble (red dot while downloads are active).\r\n* **Split Paste / Analyze FAB**: A single 52px Paste button when the input is empty; once a link is entered, Paste shrinks into a 40px compact button above the Analyze button.\r\n* **Rename Title (#36)**: Pencil button next to Copy Caption turns the title into an inline input (Enter/blur or ✓ to save, Esc to cancel). The new title is used for filenames (single, Download All, PDF), copy caption, and History.\r\n* **SoundCloud Support**: Direct scraper with `on.soundcloud.com` shortlink resolving, dynamic `client_id` extraction, `api-v2.soundcloud.com/resolve`, progressive MP3 first, then HLS audio merged into `.m4a` with per-segment progress.\r\n* **Weibo Support**: Direct scraper via `m.weibo.cn` (with `$render_data` fallback) for MP4 videos and multi-photo posts including retweets, plus Weibo TV (`/tv/show/<oid>`) through `h",
