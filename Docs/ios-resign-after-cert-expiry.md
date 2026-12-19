@@ -6,6 +6,8 @@
 
 > 本文只写步骤和清单，不涉及在本机自动执行。
 
+> 源数据更新：2026-12-20（AltGallery 143 个 app）
+
 
 ---
 
@@ -20,7 +22,7 @@
 | 5 | 下载下方清单里的 ipa | 原始 ipa |
 | 6 | 逐个重新签名 | 新签名的 ipa |
 | 7 | 覆盖安装（不清数据） | App 重新可用 |
-| 8 | 补做清单里「源里没有」的 19 个 | 逐个手工处理 |
+| 8 | 补做清单里「源里没有」的 16 个 | 逐个手工处理 |
 
 ---
 
@@ -47,7 +49,7 @@
 
 备选签名工具（同样要先用新证书签它们本体）：
 
-- **Feather** 2.9.0：https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa（AltGallery 源里也有）
+- **Feather** 2.10.1：https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa（AltGallery 源里也有）
 - **全能签** `signall.nuosike.sign` / **小源签** `fan.ipapkk.iosq`：本机已装，但官方安装页需要自己找（见第三节）
 
 ## 步骤 4：把证书导入签名工具
@@ -70,60 +72,51 @@ Feather 同理：`Files/Feather/Certificates` 或 App 内 Certificates → Impor
 
 ---
 
-## 一、源里有、可直接下载的 14 个
+## 一、源里有、可直接下载的 17 个
 
-AltGallery 源里 Bundle ID 完全一致，点链接即可下载 ipa（`本机 ⬆` = 源内版本比已装的新）。
+AltGallery 源里 Bundle ID 完全一致，点链接即可下载 ipa（`⬆` = 源内版本比已装的新）。
 
-| 应用 | Bundle ID | 已装版本 | 源内版本 | 开发者 | 下载链接 |
-|---|---|---|---|---|---|
-| Aidoku | `app.aidoku.Aidoku` | 0.9 | 0.9 | [IPA](https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa) |
-| AirCard-iOS | `com.mak5er.aircard` | 1.3.2 | 1.3.2 | [IPA](https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa) |
-| EhPanda | `app.ehpanda` | 2.8.1 | 2.8.1 | [IPA](https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa) |
-| Feather | `thewonderofyou.Feather` | 2.9.0 | 2.9.0 | [IPA](https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa) |
-| GestaltX | `com.huami.gestultx` | 1.0.6 | 1.0.5 ⬆ | [IPA](https://github.com/huamidev/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa) |
-| iTorrent | `com.xitrix.iTorrent2` | 2.2.0 | 2.2.0-1 ⬆ | [IPA](https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa) |
-| Kumone | `sb.moe.kumone-ios` | 0.3.28 | 0.3.32 ⬆ | [IPA](https://github.com/missuo/kumone/releases/download/v0.3.32/Kumone-iOS-0.3.32.ipa) |
-| MiniWatts | `org.zhaohe.MiniWatts` | 1.6.0 | 1.7.0 ⬆ | [IPA](https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa) |
-| PiliPlus | `com.example.piliplus` | 2.2.0 | 2.2.0 | [IPA](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa) |
-| Pixiv-SwiftUI | `org.eu.eslzzyl.Pixiv-SwiftUI` | 0.16.3 | 0.16.3 | [IPA](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa) |
-| Pure Live | `com.mystyle.purelive.liu` | 3.1.19 | 3.1.19 | [IPA](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa) |
-| StikDebug | `com.stik.stikdebug` | 3.2.0 | 3.2.2 ⬆ | [IPA](https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa) |
-| WQ 文件 | `cz.kolbi.wqfiles` | 0.8 | 0.9.3 ⬆ | [IPA](https://github.com/kolbicz/WQFiles/releases/download/v0.9.3/WQFiles.ipa) |
-| 知乎-- | `com.huamu013.ZhihuMinusMinus` | 0.9.5 | 0.9.10 ⬆ | [IPA](https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.10/zhihu-minus-minus-v0.9.10-unsigned.ipa) |
+| 应用 | Bundle ID | 已装版本 | 源内版本 | 源内发布日期 | 开发者 | 下载链接 |
+|---|---|---|---|---|---|---|
+| Aidoku | `app.aidoku.Aidoku` | 0.9 | 0.9.1 ⬆ | 2026-11-30 | Skitty | [IPA](https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa) |
+| AirBeep | `com.linkpass888.airbeep` | 2.5.2 | 3.0.8 ⬆ | 2026-12-15 | LinkPass888 | [IPA](https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa) |
+| AirCard-iOS | `com.mak5er.aircard` | 1.3.2 | 1.3.2 | 2026-10-04 | Mak5er | [IPA](https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa) |
+| EhPanda | `app.ehpanda` | 2.8.1 | 3.1.0 ⬆ | 2026-11-30 | EhPanda-Team | [IPA](https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa) |
+| Feather | `thewonderofyou.Feather` | 2.9.0 | 2.10.1 ⬆ | 2026-12-09 | Samara | [IPA](https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa) |
+| GestaltX | `com.huami.gestultx` | 1.0.6 | 1.1.1 ⬆ | 2026-11-13 | huamidev | [IPA](https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa) |
+| iTorrent | `com.xitrix.iTorrent2` | 2.2.0 | 2.3.0-1 ⬆ | 2026-12-01 | XITRIX | [IPA](https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa) |
+| Kumone | `sb.moe.kumone-ios` | 0.3.28 | 0.4.2 ⬆ | 2026-12-12 | missuo | [IPA](https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa) |
+| MiniWatts | `org.zhaohe.MiniWatts` | 1.6.0 | 1.7.1 ⬆ | 2026-12-06 | ResistanceTo | [IPA](https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa) |
+| Mori | `com.mori.downloader` | 4.5.1 | 4.9.0 ⬆ | 2026-12-16 | coflyn | [IPA](https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa) |
+| PiliPlus | `com.example.piliplus` | 2.2.0 | 2.2.1 ⬆ | 2026-11-14 | bggRGjQaUbCoE | [IPA](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa) |
+| Pixiv-SwiftUI | `org.eu.eslzzyl.Pixiv-SwiftUI` | 0.16.3 | 0.16.3 | 2026-10-19 | Eslzzyl | [IPA](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa) |
+| Pure Live | `com.mystyle.purelive.liu` | 3.1.19 | 3.1.19 | 2026-10-10 | liuchuancong | [IPA](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa) |
+| Simple Live | `com.xycz.simple-live` | 1.13.2 | 1.13.4 ⬆ | 2026-11-29 | June6699 | [IPA](https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa) |
+| StikDebug | `com.stik.stikdebug` | 3.2.0 | 3.4.0 ⬆ | 2026-12-16 | StikDebug | [IPA](https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa) |
+| Swipt | `io.nekohasekai.swipt` | 0.1.0 | 0.1.0 | 2026-12-13 | nekohasekai | [IPA](https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa) |
+| WQ 文件 | `cz.kolbi.wqfiles` | 0.8 | 0.9.75 ⬆ | 2026-12-18 | kolbicz | [IPA](https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa) |
 
-## 二、源里没有的 19 个（GitHub 已核过）
+## 二、源里没有、需要自己找的 16 个
 
-2026-11 用 GitHub API 逐个搜过仓库名与 bundle id，结论写在各行「备注」里：**真正开源且有 Release 的一个都没有**，都不是「忘了搜」的漏网。
+这些要么没上 AltGallery 源，要么是 TestFlight / 私有渠道，**重签名流程里需要单独准备 ipa**。
 
-- 有源码但没发布 ipa：iOS HUB(`zym-cpu/iOSHUB`，源码在 rar 里)、Simple Live(`xiaoyaocz/dart_simple_live`)、AirBeep(`AirBeep/AirBeep` 空仓库)
-- 搜到同名但不是同一个 App：wloc(`Yu9191/wloc` 是 Surge 脚本)、亚瑟浏览器(PC 版 Chromium)、Mori、Swipt
-- 商业 App：扫描全能王、Trace
-- 不是 ipa：Octans / Relay(TestFlight)、iCTRL Runner(随 iCTRL 走)
-- 签名工具本体：LCSign / 全能签 / 小源签，走各自官方安装页
-
-**你现在能装着它们，就说明你手上有能拿到它们的渠道**（内部/私源/频道），这部分按你原来的方式重新下载即可。
-
-
-| 应用 | Bundle ID | 已装版本 | 类型 | 备注（GitHub 核查结论） |
+| 应用 | Bundle ID | 已装版本 | 类型 | 备注 |
 |---|---|---|---|---|
-| AirBeep | `com.linkpass888.airbeep` | 2.5.2 | 自签 | `AirBeep/AirBeep` 是空仓库无 Release；**Feather 里留有已签包** `Signed/5B85C2C0…/airbeep.app` |
 | iBox | `com.super.tvbox` | 2.5.0 | 自签 | 无独立开源仓库，靠频道分发 |
 | iCTRLUITests-Runner | `com.openminis.ictrl.uitests.xctrunner` | 1.0 | 自签 | iCTRL 自带 Runner，随 iCTRL 一起重签 |
-| iOS HUB | `com.nevercrynow.ioshub` | 1.0 | 自签 | `zym-cpu/iOSHUB` 只有源码（`iOSHUB.rar`），需自编译 |
+| iOS HUB | `com.nevercrynow.ioshub` | 1.0 | 自签 | `zym-cpu/iOSHUB` 只有源码，需自编译 |
 | LCSign | `com.huami.LoadController` | 1.4 | 自签 | 签名工具本体，走 https://www.sign.lc/install |
-| Mori | `com.mori.downloader` | 4.5.1 | 自签 | GitHub 同名仓库都不是这个 App，别装错 |
 | Octans | `app.qpomelo.pigeon` | 1.0 | ⛔ TestFlight | 不是 ipa，需 TestFlight 邀请 |
 | Relay | `net.sodion.relay-app` | 1.0.1 | ⛔ TestFlight | 不是 ipa，需 TestFlight 邀请 |
 | Rex | `tv.rexnow.app` | 1.0.1 | 自签 | 无独立开源仓库，靠频道分发 |
 | Roam Control | `com.roamcontrol` | 0.9.9 | 自签 | 源里 `com.sean.roamcontrol` 同名不同 ID，装错会变分身 |
-| Simple Live | `com.xycz.simple-live` | 1.13.2 | 自签 | `xiaoyaocz/dart_simple_live` 是 Flutter 源码，无 iOS Release |
-| Swipt | `io.nekohasekai.swipt` | 0.1.0 | 自签 | GitHub 同名仓库与 iOS 无关 |
 | Trace | `com.morpholioapps.trace` | 6.86 | 自签 | 商业 App，非开源 |
 | wloc | `com.yu9191.wloc` | 1.2.1 | 自签 | `Yu9191/wloc` 是 Surge/Loon 脚本，不是这个 App |
-| 亚瑟浏览器 | `com.lxm.ysbrowser` | 25.6 | 自签 | GitHub 上是 PC 版 Chromium，无关；**Feather 里留有已签包** `Signed/37BE4888…/YSBrowser.app` |
-| 全能签 | `signall.nuosike.sign` | 27.1.0 | 自签 | 签名工具本体，走官方安装页 |
-| 小源签 | `fan.ipapkk.iosq` | 1.4.0 | 自签 | 签名工具本体，走官方安装页 |
+| 亚瑟浏览器 | `com.lxm.ysbrowser` | 25.6 | 自签 | GitHub 上是 PC 版 Chromium，无关；Feather 里留有已签包 |
+| 全能签 | `signall.nuosike.sign` | 27.1.0 | 自签 | 签名工具，找官方安装页 |
+| 小源签 | `fan.ipapkk.iosq` | 1.4.0 | 自签 | 签名工具，找官方安装页 |
 | 扫描全能王 | `com.intsig.CamScannerLite` | 7.26.6 | 自签 | 商业 App，可换 App Store 正版 |
+| 知乎-- | `com.huamu013.ZhihuMinusMinus` | 0.9.5 | 自签 | 源里现在叫 [`com.huamurui.ZhihuMinusMinus`](https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa) 0.10.3，**Bundle ID 变了**——装它会变成第二个 App（分身），旧版数据不继承，要保留旧数据得直接改包 ID 不能用这个 |
 | 飓风相机 | `com.ysjf.lutcamera` | 1.8.7 | 自签 | GitHub 无对应仓库 |
 
 ## 三、签名工具本体的安装页（证书过期时最先要用）
@@ -131,7 +124,7 @@ AltGallery 源里 Bundle ID 完全一致，点链接即可下载 ipa（`本机 �
 | 工具 | Bundle ID | 安装方式 |
 |---|---|---|
 | LCSign | `com.huami.LoadController` | https://www.sign.lc/install （上传 p12+描述文件，服务器代签） |
-| Feather | `thewonderofyou.Feather` | [GitHub Releases IPA](https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa) 或 AltGallery 源，自己签 |
+| Feather | `thewonderofyou.Feather` | [GitHub Releases IPA](https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa) 或 AltGallery 源，自己签 |
 | 全能签 | `signall.nuosike.sign` | 待补（官方页面需自行确认，避免装到山寨包） |
 | 小源签 | `fan.ipapkk.iosq` | 待补（同上） |
 
@@ -141,6 +134,7 @@ AltGallery 源里 Bundle ID 完全一致，点链接即可下载 ipa（`本机 �
 
 - 免费 Apple ID 证书 **7 天**有效，开发者账号 **1 年**；到期前 1-2 天重签最省事，过期后 App 会直接打不开（图标还在，点开闪退）
 - 重签**不需要卸载**，直接覆盖安装即可，不要把步骤做成「先删后装」
-- Feather 的 `Documents/Signed/` 里有 15 个历史签名包（Aidoku / KumoneIOS / Pixiv-SwiftUI / airbeep / RoamControl / AirCard-iOS / LoadController / iTorrent / EhPanda / MiniWatts / MediaStormCamera / Player / YSBrowser / Runner×2），万一源里某个 ipa 拿不到了，可以从这里取出 `.app` 重新打包
+- Feather 的 `Documents/Signed/` 里有历史签名包，万一源里某个 ipa 拿不到了，可以从这里取出 `.app` 重新打包
 - 新证书的 Team ID 变了也没关系，覆盖安装靠的是 Bundle ID 一致
+- ✅ 源内版本变化以侧边「源内发布日期」为准；本文数据日期：2026-12-20
 
