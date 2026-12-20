@@ -1737,6 +1737,14 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "0.17.0",
+          "date": "2026-12-20",
+          "localizedDescription": "此版本用 6.3 Astra 重构了多项基础设施，大幅改善了性能和能耗，推荐升级。更多优化正在规划中\r\n\r\n## 新功能\r\n\r\n- 新增诊断日志保存与导出功能。\r\n- 新增图片目标画质不可用时的备选画质设置，并调整默认图片画质。\r\n- 账号切换时显示进度。\r\n\r\n## 优化\r\n\r\n- 优化动图加载、循环播放和帧缓存，改善详情页滚动体验。\r\n- 优化图片加载、缩略图处理和原图预加载，减少浏览时的重复计算与网络请求。\r\n- 改进 iOS 插画全屏转场、缩放手势和多页瀑布流布局。\r\n- 优化响应式网格列数、插画卡片宽度及浏览历史页面的导航体验。\r\n\r\n## 问题修复\r\n\r\n- 修复 iOS 搜索框在冷启动及输入首个字符时失焦的问题。(@ZimingADR)\r\n- 修复应用长时间挂起后登录状态丢失，以及重新登录后设置重置的问题。(@ZimingADR)\r\n- 修复小说阅读器无法打开、阅读设置保存与关闭异常，以及详情封面拉伸的问题。(@ZimingADR)\r\n- 修复插画详情页横向滑动时意外返回、切换插画时闪烁，以及放大后拖动视口迟滞的问题。\r\n- 修复收藏列表状态同步及收藏、动态页面下拉刷新异常。\r\n- 修复图片缓存清理与动图帧缓存统计问题。\r\n- 修复直连重试和分段下载问题。\r\n- 修正帮助菜单及关于页面的链接。\r\n\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.3...v0.17.0",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
+          "size": 10578087,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.16.3",
           "date": "2026-10-19",
           "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.2...v0.16.3\r\n\r\n这是一个专为 iPad 优化的版本，iOS 和 macOS 用户可以直接跳过此版本。\r\n\r\n## 问题修复\r\n\r\n- 修复 iPad 竖屏插画详情页宽度未随布局更新的问题。\r\n- 修复 iPad 网格列数设置未生效的问题。\r\n- 优化 iPad 新手引导页面的底部安全区域适配。\r\n- 修复 iPad 新手引导底部背景宽度显示异常的问题。",
@@ -1958,14 +1966,6 @@
           "localizedDescription": "## 新功能\r\n\r\n- **数据导入/导出功能**: 添加完整的数据导入/导出功能，支持与 Flutter 版本兼容的格式\r\n- **主题系统**: 添加初步的主题系统，支持自定义主题颜色\r\n- **小说阅读**: 小说阅读页添加更换字体功能\r\n- **链接显示**: 简介区域支持链接显示和点击跳转\r\n- **内容过滤**: 增强 R18 和 AI 内容过滤功能，添加仅显示 R18 选项\r\n- **动图设置**: 添加动图自动播放设置开关\r\n- **用户详情页**: 新增漫画类别，调整标签页顺序；支持公开/非公开关注\r\n- **公开/非公开过滤**: 动态页、关注列表页、小说收藏页、关注新作页等添加公开/非公开过滤支持\r\n- **重试功能**: 相关插画加载失败时显示重试功能\r\n- **macOS 功能**: 在 macOS 上添加在新窗口中打开插画和小说的功能\r\n- **国际化**: 添加英文国际化支持\r\n\r\n## Bug 修复\r\n\r\n- **搜索问题**: 修复搜索页标题行为、搜索结果页骨架屏遮挡 Picker、返回后再次搜索需要返回两次等问题\r\n- **深色模式**: 修复深色模式下相关推荐卡片标签颜色问题\r\n- **macOS 布局**: 移除 macOS 平台收藏页顶部的空白\r\n\r\n## 性能优化\r\n\r\n- 优化瀑布流布局和骨架屏显示性能",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.5.0/Pixiv-SwiftUI.ipa",
           "size": 5369916,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-01-23",
-          "localizedDescription": "## 新增\r\n\r\n- macOS 下初步的菜单栏实现\r\n- 重构应用启动流程和优化数据加载\r\n- 优化插画下载和保存功能\r\n- 支持全屏图片查看时显示宽高比并优化加载状态\r\n\r\n## 修复\r\n\r\n- 切换用户时刷新推荐画师列表\r\n- 卡片标签在深色模式下文字不可见的问题\r\n- 动态、收藏和小说页右上角头像按钮不显示的问题\r\n- 过滤相关插画中的当前作品并优化去重逻辑\r\n- 移除小说详情页开始阅读按钮的震动效果\r\n\r\n## 重构\r\n\r\n- 优化启动图展示\r\n- 将 refreshable 修饰符移到 ScrollView 外部\r\n\r\n## 其他\r\n\r\n- 将登录页标题改为 Pixiv-SwiftUI\r\n- 集成 SwiftLint 插件并应用自动格式修复\r\n- 移除 Apple Vision 目标\r\n- 解决了一些警告",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.4.2/Pixiv-SwiftUI.ipa",
-          "size": 5166896,
           "minOSVersion": "15.0"
         },
         {
