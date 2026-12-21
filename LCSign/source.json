@@ -1737,11 +1737,19 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "0.17.1",
+          "date": "2026-12-21",
+          "localizedDescription": "## 新功能\r\n\r\n- 更新弹窗支持渲染 Markdown 格式的更新日志，并可复制当前设备对应的安装包链接\r\n\r\n## 优化\r\n\r\n- 用原生库替代了手写的直连实现，HTTP/3 直连模式更稳定，性能更好。包体积有小幅增加。\r\n- 重构了 App 中以图片瀑布流为主的内容流组件，修正了多处遗留问题\r\n\r\n## 问题修复\r\n\r\n- 修复切换账号后，推荐画师和推荐标签停留在加载状态的问题。(@ZimingADR)\r\n- 修复多账号切换条目部分区域无法点击及缺少按下反馈的问题。(@ZimingADR)\r\n- 修复手动检查更新时弹窗样式不一致的问题。\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.0...v0.17.1",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+          "size": 13400842,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.17.0",
           "date": "2026-12-20",
-          "localizedDescription": "此版本用 6.3 Astra 重构了多项基础设施，大幅改善了性能和能耗，推荐升级。更多优化正在规划中\r\n\r\n## 新功能\r\n\r\n- 新增诊断日志保存与导出功能。\r\n- 新增图片目标画质不可用时的备选画质设置，并调整默认图片画质。\r\n- 账号切换时显示进度。\r\n\r\n## 优化\r\n\r\n- 优化动图加载、循环播放和帧缓存，改善详情页滚动体验。\r\n- 优化图片加载、缩略图处理和原图预加载，减少浏览时的重复计算与网络请求。\r\n- 改进 iOS 插画全屏转场、缩放手势和多页瀑布流布局。\r\n- 优化响应式网格列数、插画卡片宽度及浏览历史页面的导航体验。\r\n\r\n## 问题修复\r\n\r\n- 修复 iOS 搜索框在冷启动及输入首个字符时失焦的问题。(@ZimingADR)\r\n- 修复应用长时间挂起后登录状态丢失，以及重新登录后设置重置的问题。(@ZimingADR)\r\n- 修复小说阅读器无法打开、阅读设置保存与关闭异常，以及详情封面拉伸的问题。(@ZimingADR)\r\n- 修复插画详情页横向滑动时意外返回、切换插画时闪烁，以及放大后拖动视口迟滞的问题。\r\n- 修复收藏列表状态同步及收藏、动态页面下拉刷新异常。\r\n- 修复图片缓存清理与动图帧缓存统计问题。\r\n- 修复直连重试和分段下载问题。\r\n- 修正帮助菜单及关于页面的链接。\r\n\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.3...v0.17.0",
+          "localizedDescription": "> 已修正安装包中的版本号。此前安装 v0.17.0 的用户请重新下载安装，以消除重复更新提醒。\n\n此版本用 6.3 Astra 重构了多项基础设施，大幅改善了性能和能耗，推荐升级。更多优化正在规划中\r\n\r\n## 新功能\r\n\r\n- 新增诊断日志保存与导出功能。\r\n- 新增图片目标画质不可用时的备选画质设置，并调整默认图片画质。\r\n- 账号切换时显示进度。\r\n\r\n## 优化\r\n\r\n- 优化动图加载、循环播放和帧缓存，改善详情页滚动体验。\r\n- 优化图片加载、缩略图处理和原图预加载，减少浏览时的重复计算与网络请求。\r\n- 改进 iOS 插画全屏转场、缩放手势和多页瀑布流布局。\r\n- 优化响应式网格列数、插画卡片宽度及浏览历史页面的导航体验。\r\n\r\n## 问题修复\r\n\r\n- 修复 iOS 搜索框在冷启动及输入首个字符时失焦的问题。(@ZimingADR)\r\n- 修复应用长时间挂起后登录状态丢失，以及重新登录后设置重置的问题。(@ZimingADR)\r\n- 修复小说阅读器无法打开、阅读设置保存与关闭异常，以及详情封面拉伸的问题。(@ZimingADR)\r\n- 修复插画详情页横向滑动时意外返回、切换插画时闪烁，以及放大后拖动视口迟滞的问题。\r\n- 修复收藏列表状态同步及收藏、动态页面下拉刷新异常。\r\n- 修复图片缓存清理与动图帧缓存统计问题。\r\n- 修复直连重试和分段下载问题。\r\n- 修正帮助菜单及关于页面的链接。\r\n\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.3...v0.17.0",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-          "size": 10578087,
+          "size": 10578078,
           "minOSVersion": "15.0"
         },
         {
@@ -1942,30 +1950,6 @@
           "localizedDescription": "## 新功能\r\n\r\n- 小说导出功能\r\n  - TXT 格式导出 (f28b82c)\r\n  - EPUB 格式导出支持 (c95e64a)\r\n  - 小说后台导出支持 (e6e72b7)\r\n  - 支持单本小说和小说系列导出\r\n\r\n## 性能优化\r\n\r\n- 优化推荐页和动态页数据加载性能，使用并发加载 (e93e966)\r\n- 改用并行加载提升 NovelStore 性能 (6602970)\r\n\r\n## Bug 修复\r\n\r\n- 修复插画瀑布流骨架屏宽度与实际卡片宽度不一致的问题 (989d5af)\r\n- 修复收藏缓存功能开启时新收藏没有自动缓存图片的问题 (f9a11a1)\r\n- 修复 macOS 简介链接无法打开的问题 (ce85301)\r\n- 修复小说页加载时闪烁问题 (6602970)\r\n- 移除 macOS NovelSeriesView 灰色边框 (77c0514)\r\n\r\n## 重构\r\n\r\n- 重构骨架屏组件 (4b9cf1d)\r\n- 改进 NovelSeriesView 导航和布局 (ca7d906)\r\n- 移除翻译备选服务，简化配置流程 (478976f)",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.7.1/Pixiv-SwiftUI.ipa",
           "size": 5830091,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-01-31",
-          "localizedDescription": "## 新功能\r\n\r\n- 插画收藏永久缓存系统，支持收藏删除后查看已删除收藏\r\n- 图片元数据导出功能，可在下载时将元数据写入图片\r\n- Bing 和腾讯翻译服务支持（Bing 设为默认翻译服务）\r\n- 翻译组件支持整段翻译和翻译后 HTML 解析\r\n- 为 Google 网页翻译添加测试按钮\r\n- 删除插画/小说功能\r\n- 用户详情页刷新功能\r\n- macOS 刷新功能（推荐页、动态页、收藏页等）\r\n- 小说详情页 iOS 评论按钮\r\n- 在详情页元数据区域显示 AI 生成标记\r\n- macOS 详情页改进左右分栏布局\r\n\r\n## 改进优化\r\n\r\n- 迁移到 Swift 6.0\r\n- WaterfallGrid 组件性能优化和 API 设计改进\r\n- 统一插画卡片标签系统，相关推荐卡片添加漫画和动图标签\r\n- 统一双平台的设置分类\r\n- 项目重构：文件归类与代码去重\r\n\r\n## Bug 修复\r\n\r\n- 修正 macOS 下多页插画的错位问题\r\n- 修复编译警告\r\n\r\n此版本开始发布 Intel 版本的 dmg 安装包。",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.7.0/Pixiv-SwiftUI.ipa",
-          "size": 5641510,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-01-30",
-          "localizedDescription": "## 新功能\r\n\r\n- macOS 现在可以使用独立窗口预览插画\r\n- 添加评论回复功能\r\n- 添加评论删除功能\r\n- 小说详情页实时同步阅读进度\r\n- 小说详情页按钮显示阅读进度百分比\r\n- 小说详情页根据阅读进度动态显示按钮文案\r\n\r\n## Bug 修复\r\n\r\n- 修复 macOS 小说阅读器冻结和性能问题\r\n\r\n## 重构优化\r\n\r\n- 优化 macOS 插画/小说详情页",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.6.0/Pixiv-SwiftUI.ipa",
-          "size": 5435058,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.0",
-          "date": "2026-01-29",
-          "localizedDescription": "## 新功能\r\n\r\n- **数据导入/导出功能**: 添加完整的数据导入/导出功能，支持与 Flutter 版本兼容的格式\r\n- **主题系统**: 添加初步的主题系统，支持自定义主题颜色\r\n- **小说阅读**: 小说阅读页添加更换字体功能\r\n- **链接显示**: 简介区域支持链接显示和点击跳转\r\n- **内容过滤**: 增强 R18 和 AI 内容过滤功能，添加仅显示 R18 选项\r\n- **动图设置**: 添加动图自动播放设置开关\r\n- **用户详情页**: 新增漫画类别，调整标签页顺序；支持公开/非公开关注\r\n- **公开/非公开过滤**: 动态页、关注列表页、小说收藏页、关注新作页等添加公开/非公开过滤支持\r\n- **重试功能**: 相关插画加载失败时显示重试功能\r\n- **macOS 功能**: 在 macOS 上添加在新窗口中打开插画和小说的功能\r\n- **国际化**: 添加英文国际化支持\r\n\r\n## Bug 修复\r\n\r\n- **搜索问题**: 修复搜索页标题行为、搜索结果页骨架屏遮挡 Picker、返回后再次搜索需要返回两次等问题\r\n- **深色模式**: 修复深色模式下相关推荐卡片标签颜色问题\r\n- **macOS 布局**: 移除 macOS 平台收藏页顶部的空白\r\n\r\n## 性能优化\r\n\r\n- 优化瀑布流布局和骨架屏显示性能",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.5.0/Pixiv-SwiftUI.ipa",
-          "size": 5369916,
           "minOSVersion": "15.0"
         },
         {
