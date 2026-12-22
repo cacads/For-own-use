@@ -1737,6 +1737,14 @@
       "category": "影音下载",
       "versions": [
         {
+          "version": "0.17.2",
+          "date": "2026-12-22",
+          "localizedDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\r\n\r\n修复：\r\n- 插画详情页和预览窗口画质不一致时的崩溃\r\n- 预览窗口加载进度圆环和图片信息重叠的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.17.1",
           "date": "2026-12-21",
           "localizedDescription": "## 新功能\r\n\r\n- 更新弹窗支持渲染 Markdown 格式的更新日志，并可复制当前设备对应的安装包链接\r\n\r\n## 优化\r\n\r\n- 用原生库替代了手写的直连实现，HTTP/3 直连模式更稳定，性能更好。包体积有小幅增加。\r\n- 重构了 App 中以图片瀑布流为主的内容流组件，修正了多处遗留问题\r\n\r\n## 问题修复\r\n\r\n- 修复切换账号后，推荐画师和推荐标签停留在加载状态的问题。(@ZimingADR)\r\n- 修复多账号切换条目部分区域无法点击及缺少按下反馈的问题。(@ZimingADR)\r\n- 修复手动检查更新时弹窗样式不一致的问题。\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.0...v0.17.1",
@@ -1942,14 +1950,6 @@
           "localizedDescription": "Bug 修复\r\n\r\n- 修复推荐页加载时闪烁\"没有加载到推荐内容\"的问题\r\n- 修复 iPad 启动时图标位置偏移问题\r\n- 修复浏览历史页加载更多功能\r\n\r\n功能改进\r\n\r\n- 为小说翻译添加失败提示\r\n- iPad 自适应导航布局\r\n\r\nUI/UX 改进\r\n\r\n- 为所有列表页和瀑布流页添加\"已经到底了\"结束提示\r\n- 为搜索页热门标签添加骨架屏加载动画\r\n- 为 macOS 适配骨架屏加载数量\r\n- 优化骨架屏加载组件",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.7.2/Pixiv-SwiftUI.ipa",
           "size": 5844665,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.7.1",
-          "date": "2026-02-01",
-          "localizedDescription": "## 新功能\r\n\r\n- 小说导出功能\r\n  - TXT 格式导出 (f28b82c)\r\n  - EPUB 格式导出支持 (c95e64a)\r\n  - 小说后台导出支持 (e6e72b7)\r\n  - 支持单本小说和小说系列导出\r\n\r\n## 性能优化\r\n\r\n- 优化推荐页和动态页数据加载性能，使用并发加载 (e93e966)\r\n- 改用并行加载提升 NovelStore 性能 (6602970)\r\n\r\n## Bug 修复\r\n\r\n- 修复插画瀑布流骨架屏宽度与实际卡片宽度不一致的问题 (989d5af)\r\n- 修复收藏缓存功能开启时新收藏没有自动缓存图片的问题 (f9a11a1)\r\n- 修复 macOS 简介链接无法打开的问题 (ce85301)\r\n- 修复小说页加载时闪烁问题 (6602970)\r\n- 移除 macOS NovelSeriesView 灰色边框 (77c0514)\r\n\r\n## 重构\r\n\r\n- 重构骨架屏组件 (4b9cf1d)\r\n- 改进 NovelSeriesView 导航和布局 (ca7d906)\r\n- 移除翻译备选服务，简化配置流程 (478976f)",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.7.1/Pixiv-SwiftUI.ipa",
-          "size": 5830091,
           "minOSVersion": "15.0"
         },
         {
